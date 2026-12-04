@@ -70,6 +70,7 @@ Currently, I'm expanding my knowledge in:
 * 🌐 Web Development
 * 🐳 Docker & Containers
 * 🎮 Game Development with Unity
+* 🎮 Game Development on Roblox
 * 🧠 Software Engineering
 * 🔐 Computer Networks & Systems
 * 📐 Computer Science fundamentals
